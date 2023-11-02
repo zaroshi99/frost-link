@@ -1,3 +1,4 @@
 # Changelog
 
 - 2023-10-28: add initial project scaffold
+- 2023-11-02: add whitelist merkle verification
