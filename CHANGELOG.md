@@ -4,3 +4,4 @@
 - 2023-11-02: add whitelist merkle verification
 - 2023-11-12: fix nonce handling in mint
 - 2023-11-12: add CI workflow
+- 2023-11-15: add .env.example
