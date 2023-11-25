@@ -5,3 +5,4 @@
 - 2023-11-12: fix nonce handling in mint
 - 2023-11-12: add CI workflow
 - 2023-11-15: add .env.example
+- 2023-11-25: document deployment steps
