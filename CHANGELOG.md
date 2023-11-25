@@ -7,3 +7,4 @@
 - 2023-11-15: add .env.example
 - 2023-11-25: document deployment steps
 - 2023-11-25: style landing page
+- 2023-11-25: add whitelist merkle verification
