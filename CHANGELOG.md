@@ -11,3 +11,4 @@
 - 2023-11-28: bump dependency versions
 - 2023-11-28: refactor contract for gas efficiency
 - 2023-11-30: clean up unused imports
+- 2023-11-30: document deployment steps
