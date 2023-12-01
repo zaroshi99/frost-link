@@ -12,3 +12,4 @@
 - 2023-11-28: refactor contract for gas efficiency
 - 2023-11-30: clean up unused imports
 - 2023-11-30: document deployment steps
+- 2023-12-01: improve error handling in deploy script
