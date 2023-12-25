@@ -17,3 +17,4 @@
 - 2023-12-03: add frontend skeleton
 - 2023-12-04: update contract compiler
 - 2023-12-25: add events for tracking
+- 2023-12-25: fix mint logic edge case
