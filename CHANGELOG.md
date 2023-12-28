@@ -18,3 +18,4 @@
 - 2023-12-04: update contract compiler
 - 2023-12-25: add events for tracking
 - 2023-12-25: fix mint logic edge case
+- 2023-12-28: add initial project scaffold
