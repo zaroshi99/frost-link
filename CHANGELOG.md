@@ -22,3 +22,4 @@
 - 2023-12-31: add initial project scaffold
 - 2024-01-01: fix nonce handling in mint
 - 2024-01-01: add events for tracking
+- 2024-01-03: add batch mint support
