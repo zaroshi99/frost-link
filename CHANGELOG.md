@@ -24,3 +24,4 @@
 - 2024-01-01: add events for tracking
 - 2024-01-03: add batch mint support
 - 2024-01-03: add batch mint support
+- 2024-01-05: document deployment steps
