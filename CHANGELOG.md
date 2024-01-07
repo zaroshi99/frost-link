@@ -26,3 +26,4 @@
 - 2024-01-03: add batch mint support
 - 2024-01-05: document deployment steps
 - 2024-01-05: add collection config
+- 2024-01-07: add pinata upload helper
