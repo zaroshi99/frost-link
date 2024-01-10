@@ -32,3 +32,4 @@
 - 2024-01-08: update license headers
 - 2024-01-10: bump dependency versions
 - 2024-01-10: bump dependency versions
+- 2024-01-10: add collection config
