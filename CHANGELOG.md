@@ -30,3 +30,4 @@
 - 2024-01-08: style landing page
 - 2024-01-08: add security notes
 - 2024-01-08: update license headers
+- 2024-01-10: bump dependency versions
