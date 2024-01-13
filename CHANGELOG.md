@@ -33,3 +33,4 @@
 - 2024-01-10: bump dependency versions
 - 2024-01-10: bump dependency versions
 - 2024-01-10: add collection config
+- 2024-01-13: add CI workflow
