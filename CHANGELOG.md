@@ -36,3 +36,4 @@
 - 2024-01-13: add CI workflow
 - 2024-01-13: bump dependency versions
 - 2024-01-16: add batch mint support
+- 2024-01-16: optimize tokenURI loop
