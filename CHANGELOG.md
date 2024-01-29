@@ -39,3 +39,4 @@
 - 2024-01-16: optimize tokenURI loop
 - 2024-01-18: bump dependency versions
 - 2024-01-18: update README with setup instructions
+- 2024-01-29: reduce contract size
