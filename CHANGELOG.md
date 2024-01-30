@@ -41,3 +41,4 @@
 - 2024-01-18: update README with setup instructions
 - 2024-01-29: reduce contract size
 - 2024-01-29: update license headers
+- 2024-01-30: add pinata upload helper
