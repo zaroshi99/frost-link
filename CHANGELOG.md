@@ -42,3 +42,4 @@
 - 2024-01-29: reduce contract size
 - 2024-01-29: update license headers
 - 2024-01-30: add pinata upload helper
+- 2024-01-31: wire up wallet connect
