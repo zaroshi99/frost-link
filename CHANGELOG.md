@@ -44,3 +44,4 @@
 - 2024-01-30: add pinata upload helper
 - 2024-01-31: wire up wallet connect
 - 2024-02-10: improve error handling in deploy script
+- 2024-02-10: add initial project scaffold
