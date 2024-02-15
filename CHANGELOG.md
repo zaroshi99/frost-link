@@ -47,3 +47,4 @@
 - 2024-02-10: add initial project scaffold
 - 2024-02-11: add security notes
 - 2024-02-14: add metadata generation script
+- 2024-02-15: refactor contract for gas efficiency
