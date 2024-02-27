@@ -48,3 +48,4 @@
 - 2024-02-11: add security notes
 - 2024-02-14: add metadata generation script
 - 2024-02-15: refactor contract for gas efficiency
+- 2024-02-27: update contract compiler
