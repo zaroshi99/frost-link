@@ -51,3 +51,4 @@
 - 2024-02-27: update contract compiler
 - 2024-02-28: add opensea metadata fields
 - 2024-02-29: add events for tracking
+- 2024-02-29: update contract compiler
