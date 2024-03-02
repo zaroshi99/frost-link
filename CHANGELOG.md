@@ -54,3 +54,4 @@
 - 2024-02-29: update contract compiler
 - 2024-03-02: add .env.example
 - 2024-03-02: bump dependency versions
+- 2024-03-02: fix mint logic edge case
