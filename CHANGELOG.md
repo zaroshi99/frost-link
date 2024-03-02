@@ -53,3 +53,4 @@
 - 2024-02-29: add events for tracking
 - 2024-02-29: update contract compiler
 - 2024-03-02: add .env.example
+- 2024-03-02: bump dependency versions
