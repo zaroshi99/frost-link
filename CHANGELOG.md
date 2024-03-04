@@ -55,3 +55,4 @@
 - 2024-03-02: add .env.example
 - 2024-03-02: bump dependency versions
 - 2024-03-02: fix mint logic edge case
+- 2024-03-04: add events for tracking
