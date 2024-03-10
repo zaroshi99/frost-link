@@ -59,3 +59,4 @@
 - 2024-03-04: update README with setup instructions
 - 2024-03-08: reduce contract size
 - 2024-03-09: tweak gas limits in config
+- 2024-03-10: update contract compiler
